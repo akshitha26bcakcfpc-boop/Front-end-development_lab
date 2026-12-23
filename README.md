@@ -6,5 +6,5 @@
  
 2.HTML5 Semantic layout
 
-https://akshitha26bcakcfpc-boop.github.io/Front-end-development_lab/2nd_program lab.html
+https://akshitha26bcakcfpc-boop.github.io/Front-end-development_lab/2nd_program lab
 
